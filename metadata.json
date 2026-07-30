@@ -1,0 +1,6 @@
+{
+  "name": "لوحة تحكم المتجر - السماوة أوفرز",
+  "description": "لوحة تحكم متكاملة لمدير متجر السماوة أوفرز لإدارة المنتجات، الطلبات، البنرات الإعلانية وإعدادات المتجر مع رفع الصور إلى Cloudinary وترابط مباشر مع Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

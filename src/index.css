@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --md-sys-color-primary: #81D8D0;
+  --md-sys-color-on-primary: #003733;
+  --md-sys-color-primary-container: #104E4A;
+  --md-sys-color-on-primary-container: #9CF4EC;
+  
+  --md-sys-color-secondary: #B1CCC6;
+  --md-sys-color-on-secondary: #1C3530;
+  --md-sys-color-secondary-container: #334B46;
+  --md-sys-color-on-secondary-container: #CCE8E2;
+
+  --md-sys-color-tertiary: #AFCAE4;
+  --md-sys-color-on-tertiary: #193348;
+  --md-sys-color-tertiary-container: #30495F;
+  --md-sys-color-on-tertiary-container: #CBE6FF;
+
+  --md-sys-color-error: #FFB4AB;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000A;
+  --md-sys-color-on-error-container: #FFDAD6;
+
+  --md-sys-color-background: #0F1413;
+  --md-sys-color-on-background: #DEE4E2;
+  
+  --md-sys-color-surface: #0F1413;
+  --md-sys-color-on-surface: #DEE4E2;
+  --md-sys-color-surface-variant: #3F4947;
+  --md-sys-color-on-surface-variant: #BEC9C6;
+  
+  --md-sys-color-surface-container-lowest: #0A0F0E;
+  --md-sys-color-surface-container-low: #171D1C;
+  --md-sys-color-surface-container: #1B2120;
+  --md-sys-color-surface-container-high: #252B2A;
+  --md-sys-color-surface-container-highest: #303635;
+
+  --md-sys-color-outline: #889390;
+  --md-sys-color-outline-variant: #3F4947;
+
+  --md-sys-shape-corner-full: 9999px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-small: 8px;
+
+  --sidebar-w: 280px;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ms-icon {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--md-sys-color-surface-container-lowest);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--md-sys-color-surface-container-highest);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--md-sys-color-outline);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--md-sys-color-surface-container) 25%, var(--md-sys-color-surface-container-highest) 50%, var(--md-sys-color-surface-container) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--md-sys-shape-corner-small);
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes modalPop {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.animate-modal-pop {
+  animation: modalPop 0.2s cubic-bezier(0, 0, 0.2, 1) forwards;
+}
